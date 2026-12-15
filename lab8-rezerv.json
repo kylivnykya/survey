@@ -1,0 +1,12 @@
+{
+    "opys": "Резервні демонстраційні дані. Використовуються лише тоді, коли сервер lab.vntu.org недоступний.",
+    "students": [
+        {"name": "Олена", "surname": "Коваль", "age": 18, "email": "olena.demo@example.com"},
+        {"name": "Максим", "surname": "Бондар", "age": 19, "email": "maksym.demo@example.com"},
+        {"name": "Ірина", "surname": "Мельник", "age": 18, "email": "iryna.demo@example.com"}
+    ],
+    "teachers": [
+        {"name": "Андрій", "surname": "Ткаченко", "age": 41, "email": "andrii.demo@example.com"},
+        {"name": "Наталія", "surname": "Шевчук", "age": 37, "email": "natalia.demo@example.com"}
+    ]
+}

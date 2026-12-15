@@ -1,0 +1,136 @@
+/* ===== Кольори: смарагд і золото ===== */
+:root {
+    --smarahd: #0f5c45;
+    --smarahd-svitlyj: #e8f3ef;
+    --zoloto: #c9a227;
+    --tekst: #1f2a26;
+    --siryj: #5f6b66;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px 16px 40px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: var(--tekst);
+    background: #f5f7f6;
+}
+
+/* ===== Меню ===== */
+.menu {
+    max-width: 1200px;
+    margin: 0 auto 16px;
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    padding: 8px 16px;
+    border-radius: 6px;
+    color: var(--smarahd);
+    text-decoration: none;
+    border: 1px solid #cfdcd6;
+    background: #fff;
+}
+
+.menu a:hover,
+.menu a.aktyvne {
+    background: var(--smarahd);
+    border-color: var(--smarahd);
+    color: #fff;
+}
+
+/* ===== Основний блок ===== */
+.kartka {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 28px 32px;
+    background: #fff;
+    border-radius: 10px;
+    border-top: 4px solid var(--zoloto);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+}
+
+h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+    color: var(--smarahd);
+}
+
+.opys {
+    margin: 0 0 16px;
+    color: var(--siryj);
+    font-size: 14px;
+    word-break: break-all;
+}
+
+code {
+    padding: 2px 6px;
+    background: #f0f2f1;
+    border-radius: 4px;
+    font-size: 13px;
+}
+
+/* ===== Повідомлення про стан ===== */
+.status {
+    padding: 10px 14px;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.status.ok {
+    background: var(--smarahd-svitlyj);
+    border-left: 4px solid var(--smarahd);
+}
+
+.status.uvaga {
+    background: #fdf6e0;
+    border-left: 4px solid var(--zoloto);
+}
+
+.status.pomylka {
+    background: #fdecec;
+    border-left: 4px solid #c0392b;
+}
+
+/* ===== Таблиця ===== */
+.obgortka {
+    overflow-x: auto;   /* на телефоні таблицю можна гортати вбік */
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+th {
+    padding: 10px 12px;
+    text-align: left;
+    color: #fff;
+    background: var(--smarahd);
+    white-space: nowrap;
+}
+
+td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #e3e8e6;
+}
+
+tr:nth-child(even) td {
+    background: #f8faf9;
+}
+
+tr:hover td {
+    background: var(--smarahd-svitlyj);
+}
+
+@media (max-width: 600px) {
+    .kartka {
+        padding: 20px 16px;
+    }
+}

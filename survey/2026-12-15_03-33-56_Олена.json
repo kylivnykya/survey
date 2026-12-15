@@ -1,0 +1,27 @@
+{
+    "imya": "Олена",
+    "email": "olenfyitiityc@gmail.com",
+    "data_zapovnennya": "15.12.2026 03:33:56",
+    "vidpovidi": [
+        {
+            "pytannya": "Який квест обираєте?",
+            "vidpovid": "«Втеча з лабораторії» (фантастика)"
+        },
+        {
+            "pytannya": "Формат гри:",
+            "vidpovid": "з актором"
+        },
+        {
+            "pytannya": "Рівень складності:",
+            "vidpovid": "легкий"
+        },
+        {
+            "pytannya": "Скільки вас у команді?",
+            "vidpovid": "4 учасники"
+        },
+        {
+            "pytannya": "Вік наймолодшого учасника:",
+            "vidpovid": "до 7 років"
+        }
+    ]
+}
